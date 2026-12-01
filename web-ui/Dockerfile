@@ -3,7 +3,7 @@
 #   docker build -f web-ui/Dockerfile -t ghcr.io/<owner>/skybook-web-ui:dev .
 
 # 1. Generate the TypeScript clients from the same specs the services implement (API-first).
-FROM openapitools/openapi-generator-cli:v7.27.0 AS api-clients
+FROM openapitools/openapi-generator-cli:v7.28.0 AS api-clients
 WORKDIR /work/web-ui
 COPY api /work/api
 COPY web-ui/openapi-generator ./openapi-generator
