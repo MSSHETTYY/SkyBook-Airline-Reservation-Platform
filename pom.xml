@@ -47,7 +47,7 @@
         <stripe.version>34.1.0</stripe.version>
         <pact.version>4.7.7</pact.version>
         <wiremock.version>3.13.2</wiremock.version>
-        <rest-assured.version>6.3.0</rest-assured.version>
+        <rest-assured.version>7.0.0</rest-assured.version>
         <sol-jms.version>10.30.2</sol-jms.version>
 
         <checkstyle.version>14.4.0</checkstyle.version>
